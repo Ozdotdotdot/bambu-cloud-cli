@@ -1,0 +1,6 @@
+agent/cloud_agent
+agent/res/
+__pycache__/
+*.log
+*.log.enc
+*.conf

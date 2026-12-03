@@ -1,0 +1,4 @@
+#!/bin/sh
+# wrapper: runs bambu.py with its one dependency (paho-mqtt) via uv
+DIR=$(dirname "$(readlink -f "$0")")
+exec uv run --quiet --no-project --with paho-mqtt python3 "$DIR/bambu.py" "$@"
