@@ -30,7 +30,7 @@ installed and **logged in** (let it install the network plugin), the printer bou
 account and on your LAN, plus `g++`, `curl` and [`uv`](https://docs.astral.sh/uv/).
 
 ```sh
-git clone <this repo> && cd bambu-cloud-cli
+git clone https://github.com/Ozdotdotdot/bambu-cloud-cli && cd bambu-cloud-cli
 ./setup.sh          # builds, fetches Bambu's public CA certs, finds your printer + login
 bambu check         # ok: logged in, printer connected, device cert installed
 ```
